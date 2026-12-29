@@ -1,0 +1,12 @@
+priorite,site_renseigne,seuil_avis_atteint,effectif
+Basse,0,1,1
+Basse,1,0,2
+Basse,1,1,1
+Haute,0,0,21
+Haute,0,1,35
+Haute,1,0,74
+Haute,1,1,282
+Moyenne,0,0,17
+Moyenne,0,1,1
+Moyenne,1,0,40
+Moyenne,1,1,26
